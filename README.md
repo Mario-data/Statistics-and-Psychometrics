@@ -1,7 +1,7 @@
 # Statistics-and-Psychometrics
 Here you will find some projects around Statistics, Psychometrics and Biostatistics I have designed or collaborated.
 
-### <u> Projects </u>
+### <ins> Projects </ins>
 - **Psychometric Analysis of Big Five model:** https://github.com/Mario-data/Analisis-Psicometrico-Big-Five
 
 ### <u> Ongoing models </u>
